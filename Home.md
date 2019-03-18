@@ -9,7 +9,7 @@ By launching several sessions of an application, you might be able to:
 - compare variations of a workspace
 - check plugin behavior on different versions
 - check application behavior on different JDKs
-- design repeatable scenarios useful for tests, documention and presentations
+- design repeatable scenarios useful for tests, documentation and presentations
 
 ## How to use
 
