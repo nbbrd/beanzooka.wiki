@@ -11,6 +11,14 @@ By launching several sessions of an application, you might be able to:
 - check application behavior on different JDKs
 - design repeatable scenarios useful for tests, documentation and presentations
 
+## Installing
+This application requires Java 8 or later to run.  
+There is no installation; you just need to download the [latest version](https://github.com/nbbrd/beanzooka/releases/latest) and put it somewhere on your computer.
+
+Two different binaries are currently available:
+- `*-bin.jar`: generic binary that works on any system. Type `java -jar ...-bin.jar` to run it.
+- `*.exe`: specific binary for Windows
+
 ## How to use
 
 In order to launch a session, you need to specify a few resources. These resources are defined through the user interface and can be stored in an XML file for future use.
