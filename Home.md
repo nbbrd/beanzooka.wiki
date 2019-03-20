@@ -31,3 +31,6 @@ Once the resources are defined, you can launch a session by selecting an applica
 ![screenshot](assets/screenshot.png)
 
 All sessions (both running and stopped) are displayed at the bottom of the window. Their user dir and log files can be accessed by using the context menu. Note that temporary directories are deleted when Beanzooka is closed.
+
+## Credits
+Logo designed by Jeremy Demortier
