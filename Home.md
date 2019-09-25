@@ -40,5 +40,10 @@ Once the resources are defined, you can launch a session by selecting an applica
 
 All sessions (both running and stopped) are displayed at the bottom of the window. Their user dir and log files can be accessed by using the context menu. Note that temporary directories are deleted when Beanzooka is closed.
 
+## Automation
+
+It is possible to launch Beanzooka with pre-loaded resources by using the command line.  
+For example: `beanzooka.exe D:\some_resources.xml`
+
 ## Credits
 Logo designed by Jeremy Demortier
