@@ -16,7 +16,7 @@ This application requires Java 8 or later to run.
 There is no installation; you just need to download the [latest version](https://github.com/nbbrd/beanzooka/releases/latest) and put it somewhere on your computer.
 
 Two different binaries are currently available:
-- `*-bin.jar`: generic binary that works on any system. Type `java -jar ...-bin.jar` to run it.
+- `*-bin.jar`: generic binary that works on any system. Type `javaw -jar ...-bin.jar` to run it.
 - `*.exe`: specific binary for Windows
 
 ## How to use
